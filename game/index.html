@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — A Turkey's Great Escape</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #241a12;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    max-width: 100vw;
+    max-height: 100vh;
+    background: #ffb347;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    image-rendering: auto;
+  }
+  #hint {
+    color: #ffd9a0;
+    font-size: 14px;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">SPACE jump &middot; SHIFT dash &middot; hold &darr; to hide in a haystack &middot; P pause &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
